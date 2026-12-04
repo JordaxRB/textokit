@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TextoKit: herramientas gratuitas y privadas para trabajar con texto directamente en tu navegador.">
+  <meta name="theme-color" content="#111827">
+  <title>TextoKit — Herramientas de texto</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="TextoKit inicio"><span class="brand-mark">T</span> TextoKit</a>
+    <a class="github-link" href="https://github.com/JordaxRB/textokit" target="_blank" rel="noreferrer">Código abierto ↗</a>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">GRATUITO · PRIVADO · EN TU NAVEGADOR</p>
+      <h1>Tu texto, <span>en orden.</span></h1>
+      <p class="intro">Herramientas sencillas para contar, transformar y limpiar texto. Tus datos no salen de este dispositivo.</p>
+    </section>
+    <section class="workspace" aria-labelledby="editor-title">
+      <div class="section-heading"><div><p class="eyebrow">ÁREA DE TRABAJO</p><h2 id="editor-title">Pega o escribe tu texto</h2></div><button id="clear-btn" class="button button-quiet" type="button">Limpiar</button></div>
+      <label class="sr-only" for="text-input">Texto para procesar</label>
+      <textarea id="text-input" placeholder="Empieza a escribir o pega aquí tu texto..." spellcheck="true"></textarea>
+      <div class="stats" aria-live="polite"><span><strong id="words">0</strong> palabras</span><span><strong id="characters">0</strong> caracteres</span><span><strong id="sentences">0</strong> oraciones</span><span><strong id="reading-time">0</strong> min de lectura</span></div>
+    </section>
+    <section class="tools-section">
+      <div class="section-heading"><div><p class="eyebrow">HERRAMIENTAS</p><h2>Transforma tu texto</h2></div></div>
+      <div class="tool-grid">
+        <button class="tool-card" data-action="upper" type="button"><span class="tool-icon">AA</span><strong>Mayúsculas</strong><small>Convierte todo a mayúsculas</small></button>
+        <button class="tool-card" data-action="lower" type="button"><span class="tool-icon">aa</span><strong>Minúsculas</strong><small>Convierte todo a minúsculas</small></button>
+        <button class="tool-card" data-action="title" type="button"><span class="tool-icon">Aa</span><strong>Formato título</strong><small>Capitaliza cada palabra</small></button>
+        <button class="tool-card" data-action="trim" type="button"><span class="tool-icon">↔</span><strong>Limpiar espacios</strong><small>Quita espacios y líneas sobrantes</small></button>
+        <button class="tool-card" data-action="duplicates" type="button"><span class="tool-icon">≡</span><strong>Quitar duplicados</strong><small>Elimina líneas repetidas</small></button>
+        <button class="tool-card" data-action="sort" type="button"><span class="tool-icon">A↓</span><strong>Ordenar líneas</strong><small>Orden alfabético ascendente</small></button>
+      </div>
+      <div class="result-bar"><p id="status" role="status">Elige una herramienta para transformar tu texto.</p><button id="copy-btn" class="button button-primary" type="button">Copiar texto</button></div>
+    </section>
+  </main>
+  <footer><span>Hecho con cuidado por <a href="https://github.com/JordaxRB">Jordan</a>.</span><span>Gratis y de código abierto · Licencia MIT</span></footer>
+</body>
+</html>
